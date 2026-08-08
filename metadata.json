@@ -1,0 +1,6 @@
+{
+  "name": "AI Recruitment & Screening Studio",
+  "description": "End-to-end recruitment workflow powered by Gemini AI to extract requirements, generate JDs and screening questions, record and transcribe interviews, and evaluate candidate scorecards.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
